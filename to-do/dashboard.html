@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>لوحة التحكم - إدارة المهام</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📋 مهامي اليومية</h1>
+        
+        <!-- زر إضافة مهمة -->
+        <a href="add_task.html" class="btn">➕ إضافة مهمة جديدة</a>
+        
+        <!-- جدول عرض المهام -->
+        <table>
+            <tr>
+                <th>العنوان</th>
+                <th>الوصف</th>
+                <th>تاريخ الاستحقاق</th>
+                <th>الحالة</th>
+                <th>إجراءات</th>
+            </tr>
+            <tr>
+                <td>مراجعة SQL</td>
+                <td>حل التمارين الخاصة بقاعدة البيانات</td>
+                <td>2026-06-05</td>
+                <td>قيد التنفيذ</td>
+                <td>
+                    <a href="edit_task.html">✏️ تعديل</a> |
+                    <a href="delete_task.html">🗑️ حذف</a>
+                </td>
+            </tr>
+            <tr>
+                <td>شراء أغراض</td>
+                <td>حليب، خبز، بيض</td>
+                <td>2026-06-03</td>
+                <td>مكتملة</td>
+                <td>
+                    <a href="edit_task.html">✏️ تعديل</a> |
+                    <a href="delete_task.html">🗑️ حذف</a>
+                </td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>

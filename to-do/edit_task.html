@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>تعديل مهمة</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h2>تعديل المهمة</h2>
+    <form action="edit_task.php" method="POST">
+        <input type="hidden" name="id" value="1"> <!-- رقم المهمة -->
+        <input type="text" name="title" value="مراجعة SQL" required>
+        <textarea name="description">حل التمارين الخاصة بقاعدة البيانات</textarea>
+        <input type="date" name="due_date" value="2026-06-05" required>
+        <select name="status">
+            <option value="pending">قيد التنفيذ</option>
+            <option value="completed" selected>مكتملة</option>
+        </select>
+        <button type="submit">حفظ التعديلات</button>
+    </form>
+</div>
+</body>
+</html>

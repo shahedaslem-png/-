@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>حذف مهمة</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h2>هل أنت متأكد من حذف هذه المهمة؟</h2>
+    <form action="delete_task.php" method="POST">
+        <input type="hidden" name="id" value="1"> <!-- رقم المهمة -->
+        <button type="submit">🗑️ نعم، حذف</button>
+        <a href="dashboard.html" class="btn">إلغاء</a>
+    </form>
+</div>
+</body>
+</html>
